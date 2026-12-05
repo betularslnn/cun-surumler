@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cun – sertifikalarınız yalnızca bilgisayarınızda</title>
+<meta name="description" content="cun: sertifikalarınızı kaydedin, düzenleyin, takvimde görün ve yedekleyin. Tüm veriler yalnızca kendi bilgisayarınızda saklanır.">
+<style>
+  :root{--navy:#11203f;--ink:#1c2740;--muted:#5b6679;--line:#e3e8f0;--bg:#f6f8fb;--accent:#3b4fd8;--warn:#fff6e0;--warnline:#f0d08a}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+  a{color:var(--accent)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header.hero{background:var(--navy);color:#fff;padding:56px 0 48px}
+  .hero h1{font-size:40px;margin:0 0 8px;letter-spacing:-.5px}
+  .hero p{font-size:19px;margin:0 0 24px;opacity:.9;max-width:600px}
+  .btn{display:inline-block;background:#fff;color:var(--navy);font-weight:600;padding:13px 22px;border-radius:10px;text-decoration:none}
+  .btn:hover{opacity:.92}
+  .hero small{display:block;margin-top:12px;opacity:.75}
+  nav.toc{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  nav.toc .wrap{display:flex;gap:18px;overflow-x:auto;padding:10px 20px;white-space:nowrap}
+  nav.toc a{text-decoration:none;color:var(--muted);font-size:14px}
+  nav.toc a:hover{color:var(--navy)}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border:0}
+  h2{font-size:24px;margin:0 0 14px;color:var(--navy)}
+  h3{font-size:17px;margin:20px 0 6px}
+  ol,ul{padding-left:22px;margin:8px 0}
+  li{margin:6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:10px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+  .card b{display:block;margin-bottom:4px;color:var(--navy)}
+  .note{background:var(--warn);border:1px solid var(--warnline);border-radius:12px;padding:14px 16px;margin:14px 0}
+  code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.92em}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;background:#fff}
+  summary{cursor:pointer;font-weight:600}
+  footer{padding:28px 0 48px;color:var(--muted);font-size:14px}
+  @media(max-width:520px){.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>cun</h1>
+    <p>Sertifikalarınızı tek yerde toplayın: ekleyin, düzenleyin, takvimde görün, yedekleyin. Veriler yalnızca kendi bilgisayarınızda kalır.</p>
+    <a class="btn" href="https://github.com/betularslnn/cun-surumler/releases/latest">Son sürümü indir (Windows)</a>
+    <small>Windows 10 / 11, 64 bit · Ücretsiz · Hesap ve internet gerekmez</small>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#kurulum">Kurulum</a><a href="#uyari">Windows / antivirüs uyarısı</a><a href="#gizlilik">Gizlilik</a><a href="#pin">PIN ve kurtarma kodu</a><a href="#guncelleme">Güncelleme</a><a href="#yedek">Yedek</a><a href="#sss">Sık sorulanlar</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="kurulum">
+  <h2>Kurulum</h2>
+  <ol>
+    <li><a href="https://github.com/betularslnn/cun-surumler/releases/latest">Releases sayfasını</a> açın. En üstteki sürümde <b>Assets</b> bölümünü genişletin.</li>
+    <li><code>cun-Kurulum-X.Y.Z.exe</code> dosyasını indirin. Diğer dosyalara (<code>.blockmap</code>, <code>latest.yml</code>) dokunmanız gerekmez; bunlar otomatik güncelleme içindir.</li>
+    <li>İndirilen dosyaya çift tıklayın. Yönetici izni gerekmez; uygulama yalnızca kendi kullanıcı klasörünüze kurulur.</li>
+    <li>Kurulum bitince <b>cun</b>'u açın ve ilk açılışta bir PIN belirleyin.</li>
+  </ol>
+</section>
+
+<section id="uyari">
+  <h2>Windows veya antivirüs uyarısı çıkarsa</h2>
+  <p>cun şu an <b>dijital imzasız</b> dağıtılıyor (imza sertifikası ücretlidir). İmzasız programlarda Windows ve bazı antivirüsler temkinli davranır. Bu, uygulamanın zararlı olduğu anlamına gelmez; ama dosyayı yalnızca bu sayfadaki bağlantıdan indirdiğinizden emin olun.</p>
+  <h3>Windows SmartScreen: "Windows bilgisayarınızı korudu"</h3>
+  <ol>
+    <li><b>Ek bilgi</b> yazısına tıklayın.</li>
+    <li>Çıkan <b>Yine de çalıştır</b> düğmesine basın.</li>
+  </ol>
+  <p>Bu uyarı yalnızca ilk elle kurulumda çıkar.</p>
+  <h3>Antivirüs dosyayı işaretler ya da siler</h3>
+  <ul>
+    <li>Programın adı ve tespit türü (ör. <i>Trojan.Win32.Generic</i>) bir <b>yanlış alarm</b> olabilir; imzasız masaüstü uygulamalarında görülür.</li>
+    <li>Antivirüsün karantina bölümünden dosyayı geri yükleyip <code>%LOCALAPPDATA%\Programs\cun</code> ve <code>%APPDATA%\cun</code> klasörlerini dışlama listesine ekleyebilirsiniz.</li>
+    <li>Emin değilseniz kurmayın ve bize bildirin. Uyarının ekran görüntüsü çok işimize yarar.</li>
+  </ul>
+  <div class="note"><b>Güvenlik koruması kapatmayın.</b> Gerekirse yalnızca yukarıdaki iki klasör için dışlama ekleyin.</div>
+</section>
+
+<section id="gizlilik">
+  <h2>Gizlilik</h2>
+  <div class="grid">
+    <div class="card"><b>Veriler sizde kalır</b>Sertifikalarınız, dosyalarınız ve ayarlarınız <code>%APPDATA%\cun</code> klasöründedir. Hiçbir yere gönderilmez.</div>
+    <div class="card"><b>Hesap yok</b>Kayıt, giriş ya da bulut gerekmez.</div>
+    <div class="card"><b>Telemetri yok</b>Kullanım istatistiği ya da çökme raporu toplanmaz.</div>
+    <div class="card"><b>Tek ağ isteği</b>Uygulama yalnızca yeni sürüm var mı diye GitHub'a anonim bir istek gönderir.</div>
+  </div>
+</section>
+
+<section id="pin">
+  <h2>PIN ve kurtarma kodu</h2>
+  <ul>
+    <li>İlk açılışta 4–8 haneli bir PIN belirlersiniz. Uygulama bununla kilitlenir.</li>
+    <li>Aynı anda bir <b>kurtarma kodu</b> gösterilir. PIN'i unutursanız verilere yalnızca bu kodla yeniden girebilirsiniz.</li>
+    <li class="note" style="list-style:none;margin-left:-22px"><b>Kurtarma kodunu kâğıda yazıp saklayın.</b> Biz dahil kimse onu sizin için kurtaramaz.</li>
+    <li>Ayarlar'dan kilit davranışını seçebilirsiniz: her kapanışta kilitle, yalnızca "Kilitle" düğmesine basınca kilitle ya da hiç kilitleme.</li>
+  </ul>
+</section>
+
+<section id="guncelleme">
+  <h2>Güncelleme</h2>
+  <ol>
+    <li>Yeni sürüm olunca uygulamanın <b>sağ üst köşesinde</b> bir bildirim çıkar.</li>
+    <li>İndirme bitince <b>Şimdi yeniden başlat</b>'a basın.</li>
+    <li>Yükleme 1–4 dakika sürebilir. Bu sırada <b>cun'u elle açmayın</b>; kendiliğinden açılır.</li>
+  </ol>
+  <p>Elle denetlemek için <b>Alt</b> tuşuna basıp <i>Yardım → Güncellemeleri denetle</i>'yi seçin. Güncellemeden önce Ayarlar'dan bir yedek almanızı öneririz.</p>
+</section>
+
+<section id="yedek">
+  <h2>Yedekleme ve taşıma</h2>
+  <ul>
+    <li><i>Ayarlar → Yedekleme</i>'den istediğiniz klasöre tam yedek alın; isterseniz otomatik yedeği açın.</li>
+    <li>Başka bir bilgisayara geçerken orada cun'u kurup yedekten geri yükleyin.</li>
+    <li>Kaldırdığınızda veriler <b>silinmez</b>. Tamamen silmek için <code>%APPDATA%\cun</code> klasörünü kendiniz silin.</li>
+  </ul>
+</section>
+
+<section id="sss">
+  <h2>Sık sorulanlar</h2>
+  <details><summary>Mac ya da telefon sürümü var mı?</summary><p>Şimdilik yalnızca Windows 64 bit.</p></details>
+  <details><summary>Uygulama açılmıyor ya da hata veriyor.</summary><p><i>Alt → Yardım → Günlük kaydını aç</i> ile kayıt dosyasını açın. Kişisel bilgi varsa silip <a href="https://github.com/betularslnn/cun-surumler/issues">Issues</a> bölümünden bize gönderin.</p></details>
+  <details><summary>Güncelleme sonrası uygulama kısayolu kayboldu.</summary><p>Antivirüs kısayolu silmiş olabilir. <i>Başlat menüsünde</i> "cun" arayın ya da <code>%LOCALAPPDATA%\Programs\cun\cun.exe</code> dosyasını çalıştırın.</p></details>
+  <details><summary>PIN'imi unuttum.</summary><p>PIN ekranındaki kurtarma bağlantısını kullanıp kurtarma kodunu girin.</p></details>
+  <details><summary>Nasıl kaldırırım?</summary><p>Başlat → Ayarlar → Uygulamalar → cun → Kaldır.</p></details>
+</section>
+
+</main>
+
+<footer><div class="wrap">cun · Bu sayfa <a href="https://github.com/betularslnn/cun-surumler">cun-surumler</a> deposundan yayınlanır.</div></footer>
+</body>
+</html>
